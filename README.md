@@ -26,7 +26,7 @@ To publish:
 
 1. Add `index.html` to the repository root.
 2. On GitHub, create a repository named `ai-study-agent`. Choose **Private** if you do not want the source publicly visible. A public Pages site is public even if source privacy settings differ by plan.
-3. Upload the project files, or clone the repository and copy the files into it.
+3. Upload the project files, or clone the repository and copy the files [into](https://example.com) it.
 4. Review the changed files, then commit them with a message such as `Add AI Study Agent`.
 5. On the repository page, verify that `index.html`, `README.md`, and `.gitignore` are present and that no API keys or other secrets are included.
 6. Open **Settings → Pages**. Under **Build and deployment**, choose **Deploy from a branch**, select `main` and the `/(root)` folder, then save.
